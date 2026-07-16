@@ -1,0 +1,12 @@
+[submodule "layers/poky"]
+	path = layers/poky
+	url = git@github.com:yoctoproject/poky.git
+	branch = scarthgap
+[submodule "layers/meta-openembedded"]
+	path = layers/meta-openembedded
+	url = git@github.com:openembedded/meta-openembedded.git
+	branch = scarthgap
+[submodule "layers/meta-st-stm32mp-oss"]
+	path = layers/meta-st-stm32mp-oss
+	url = git@github.com:STMicroelectronics/meta-st-stm32mp-oss.git
+	branch = scarthgap

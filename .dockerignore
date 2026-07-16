@@ -1,0 +1,7 @@
+# Keep the build context small: build/ and layers/ are bind-mounted at
+# runtime (see scripts/docker_run.sh), not baked into the image.
+build/
+layers/
+downloads/
+sstate-cache/
+.git/
